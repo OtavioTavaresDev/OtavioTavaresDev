@@ -1,6 +1,6 @@
 # Otávio Tavares
 
-**DevSecOps Engineer | Full Stack Developer | Security Automation**
+**Junior Backend Developer | DevSecOps | Security Automation**
 
 Building secure, scalable systems — from backend APIs to offensive security tooling.  
 Focused on Python, DevSecOps, cloud-native architectures, and Linux.
